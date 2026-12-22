@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-kit="btu">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Calculadora de BTUs para Ar-Condicionado por m² | BTU Claro</title>
+  <meta name="description" content="Descubra quantos BTUs seu quarto ou sala precisa considerando área em m², sol da tarde, pessoas e eletrônicos. Grátis e sem cadastro.">
+  <meta name="robots" content="index,follow">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Calculadora de BTUs para Ar-Condicionado por m² | BTU Claro">
+  <meta property="og:description" content="Descubra quantos BTUs seu quarto ou sala precisa considerando área em m², sol da tarde, pessoas e eletrônicos. Grátis e sem cadastro.">
+  <meta property="og:url" content="https://ferramentasonline.site/btu/">
+  <link rel="canonical" href="https://ferramentasonline.site/btu/">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#FFFFFF">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#2B2D30">
+  <meta name="generator" content="Kit Claro 2.0.0">
+  <link rel="icon" href="/btu/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+  <script>(function(){var d=document.documentElement,m;try{m=localStorage.getItem('ct-theme')||localStorage.getItem('porcento-theme')||localStorage.getItem('recibo-theme')}catch(e){}if(m!=='light'&&m!=='dark'){m=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';d.dataset.ctThemeMode='auto'}else d.dataset.ctThemeMode=m;d.dataset.ctTheme=m})()</script>
+  <link rel="stylesheet" href="/cetrel/tokens.css?v=2.0.0">
+  <link rel="stylesheet" href="/kit.css?v=2.0.0">
+  <link rel="stylesheet" href="/btu/app.css?v=2.0.0">
+  <script src="/cetrel/cetrel.js?v=2.0.0" defer></script>
+  <script src="/kit.js?v=2.0.0" defer></script>
+  <script src="/btu/visual.js?v=2.0.0" defer></script>
+  <script src="/btu/app.js?v=2.0.0" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "BTU Claro",
+    "url": "https://ferramentasonline.site/btu/",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Web",
+    "inLanguage": "pt-BR",
+    "description": "Calculadora gratuita de BTUs para ar-condicionado por área em m² ou medidas do cômodo, com exposição ao sol, pessoas e aparelhos eletrônicos.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "BRL" }
+  }
+  </script>
+</head>
+<body>
+<a class="skip" href="#conteudo">Ir para o conteúdo</a>
+<header class="top no-print"><div class="wrap">
+  <a class="brand" href="/btu/"><span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3v18M4.2 7.5l15.6 9M19.8 7.5l-15.6 9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><circle cx="12" cy="12" r="2.6" fill="currentColor"/></svg></span><span>BTU Claro</span></a>
+  <nav aria-label="Principal"><a href="#guias">Guias</a><ct-theme-toggle></ct-theme-toggle></nav>
+</div></header>
+<main id="conteudo" class="wrap">
+<div class="intro"><h1>Calculadora de BTUs para ar-condicionado</h1><p>Estime a capacidade ideal em BTU/h por área, exposição ao sol, pessoas e eletrônicos.</p></div>
+<section id="calculadora" class="bench" aria-label="Calculadora BTU Claro">
+  <div class="bench-mode"><ct-segmented id="modo" raised value="area" label="Modo de entrada"><option value="area">Por área (m²)</option><option value="medidas">Por medidas (L × C)</option></ct-segmented></div>
+  <div class="split">
+    <form class="form" onsubmit="return false;" novalidate>
+      <div id="sec-area">
+        <fieldset><legend class="sr-only">Área do ambiente</legend>
+          <ct-field id="a-m2" label="Área do ambiente (m²)" inputmode="decimal" autocomplete="off" placeholder="15"></ct-field>
+        </fieldset>
+      </div>
+      <div id="sec-medidas" hidden>
+        <fieldset><legend class="sr-only">Largura e comprimento do cômodo</legend>
+          <div class="row2">
+            <ct-field id="m-larg" label="Largura (m)" inputmode="decimal" autocomplete="off" placeholder="4,0"></ct-field>
+            <ct-field id="m-comp" label="Comprimento (m)" inputmode="decimal" autocomplete="off" placeholder="5,0"></ct-field>
+          </div>
+        </fieldset>
+      </div>
+      <div class="sol-wrap">
+        <span class="sol-label">Incidência de sol no ambiente</span>
+        <ct-segmented id="sol" raised value="sombra" label="Incidência de sol"><option value="sombra">Manhã / sombra (600)</option><option value="sol">Sol da tarde (800)</option></ct-segmented>
+      </div>
+      <div class="row2" style="margin-top:12px">
+        <ct-field id="pessoas" label="Pessoas no ambiente" inputmode="numeric" autocomplete="off" placeholder="2" help="1ª pessoa já inclusa na base."></ct-field>
+        <ct-field id="aparelhos" label="Eletrônicos (TV, PC)" inputmode="numeric" autocomplete="off" placeholder="1" help="+600 BTU/h por aparelho."></ct-field>
+      </div>
+      <div class="actions"><ct-button id="btn-exemplo" variant="primary" raised icon="play">Carregar exemplo</ct-button><ct-button id="btn-limpar" variant="ghost">Limpar</ct-button></div>
+    </form>
+    <div class="out" data-peek>
+      <div class="fig" id="fig" aria-hidden="true"></div>
+      <div id="resultado" class="stack" style="gap:14px" aria-live="polite">
+        <h2 class="ans-label">Resultado — Capacidade estimada</h2>
+        <p class="ans-note">Informe a área do ambiente em m² (ou largura e comprimento) para ver a potência comercial recomendada.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<p class="foot-note">Estimativa orientativa baseada na referência comercial de 600 BTU/h por m² (sombra/manhã) ou 800 BTU/h por m² (sol da tarde), calculada no navegador sem salvar dados. Ambientes com pé-direito alto, vidro amplo ou telhado sem forro exigem avaliação técnica.</p>
+<section class="sec"><h2>Como funciona o cálculo</h2><p>Multiplique a área em m² por <code>600</code> (ambiente sombreado ou sol fraco da manhã) ou <code>800</code> (sol direto à tarde). Some a mesma taxa por cada pessoa adicional além da primeira e <code>600 BTU/h</code> por eletrônico ligado. Em seguida, escolha a capacidade comercial igual ou imediatamente acima do total. Quer estimar quanto esse aparelho vai custar na conta de luz? Use a <a href="/energia/">Calculadora de Energia</a>.</p></section>
+<section class="sec no-print" id="guias" aria-labelledby="guias-t"><h2 id="guias-t">Guias práticos sobre escolha de BTUs</h2><div class="guides">
+  <a href="/btu/quantos-btus-por-metro-quadrado/"><strong>Quantos BTUs por metro quadrado usar</strong><span>Tabela pronta de 9 m² a 50 m² comparando sombra e sol da tarde.</span></a>
+  <a href="/btu/ar-condicionado-9000-ou-12000-btus/"><strong>Ar-condicionado 9.000 ou 12.000 BTUs</strong><span>Quando 9.000 BTUs basta e quando vale subir direto para 12.000 BTUs.</span></a>
+  <a href="/btu/como-calcular-btu-para-quarto-e-sala/"><strong>Como calcular BTU para quarto e sala</strong><span>Diferenças de ocupação, eletrônicos e sol da tarde em cada cômodo.</span></a>
+  <a href="/btu/o-que-acontece-se-comprar-btu-menor-ou-maior/"><strong>BTU menor ou maior que o ideal: o que muda</strong><span>Impacto no conforto térmico, consumo de energia e desgaste do compressor.</span></a>
+</div></section>
+</main>
+<footer class="bottom no-print"><div class="wrap"><section aria-label="Mais ferramentas do dia a dia"><h2>Mais ferramentas do dia a dia</h2><nav class="more" aria-label="Ferramentas relacionadas"><a href="https://ferramentasonline.site/energia/">Calculadora de Energia</a><a href="https://ferramentasonline.site/metragem/">Metragem Clara</a><a href="https://ferramentasonline.site/proporcao/">Proporção Clara</a><a class="all" href="https://ferramentasonline.site/">Ver todas as ferramentas</a></nav></section><div class="fine"><span>BTU Claro — Estimativa informativa no navegador</span><nav aria-label="Links úteis"><a href="/btu/">Calculadora</a><a href="/btu/quantos-btus-por-metro-quadrado/">BTUs por m²</a><a href="/btu/ar-condicionado-9000-ou-12000-btus/">9.000 ou 12.000</a><a href="/btu/como-calcular-btu-para-quarto-e-sala/">Quarto e sala</a><a href="/btu/o-que-acontece-se-comprar-btu-menor-ou-maior/">BTU menor ou maior</a></nav></div></div></footer>
+</body>
+</html>

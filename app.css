@@ -1,0 +1,11 @@
+/* BTU Claro 2.0.0 — ajustes específicos; base compartilhada em /kit.css. */
+[data-kit="btu"] { --k: #0284C7; --k2: #F59E0B; }
+.res-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.res-tile { background: var(--ct-surface-2, #F4F6F8); border: 1px solid var(--ct-border, rgba(15,23,42,.1)); border-radius: 12px; padding: 12px 14px; }
+.res-tile span { display: block; font-size: .8rem; color: var(--ct-muted, #475569); }
+.res-tile strong { display: block; font-size: 1.06rem; margin-top: 2px; font-variant-numeric: tabular-nums; }
+.ans-big { font-size: clamp(1.8rem, 5vw, 2.3rem); font-weight: 700; letter-spacing: -.02em; line-height: 1.1; font-variant-numeric: tabular-nums; color: var(--k-ink, var(--k)); margin: 0; }
+.ans-sub { margin: 0; font-size: .92rem; color: var(--ct-muted, #475569); }
+.sol-wrap { margin-top: 12px; }
+.sol-label { display: block; font-size: .84rem; font-weight: 600; margin-bottom: 6px; color: var(--ct-text, #0F172A); }
+[data-ct-theme="dark"] .sol-label { color: var(--ct-text, #E2E8F0); }
